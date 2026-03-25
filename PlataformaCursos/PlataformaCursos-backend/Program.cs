@@ -1,43 +1,45 @@
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
-using PlataformaCursos_backend.Services;
+using Microsoft.OpenApi.Models;
 using System.Text;
 using PlataformaCursos_backend.Data;
 using PlataformaCursos_backend.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Configurar logging
-builder.Logging.ClearProviders();
-builder.Logging.AddConsole();
-builder.Logging.AddDebug();
-
 // Add services to the container.
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
+
+// Configurar Swagger con soporte para JWT
 builder.Services.AddSwaggerGen(c =>
 {
-    c.SwaggerDoc("v1", new() { Title = "Course Platform API", Version = "v1" });
+    c.SwaggerDoc("v1", new OpenApiInfo
+    {
+        Title = "Plataforma de Cursos API",
+        Version = "v1",
+        Description = "API para la plataforma de gestión de cursos"
+    });
 
-    // Configurar JWT en Swagger
-    c.AddSecurityDefinition("Bearer", new Microsoft.OpenApi.Models.OpenApiSecurityScheme
+    // Configurar autenticación en Swagger
+    c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
         Description = "JWT Authorization header using the Bearer scheme. Enter 'Bearer' [space] and then your token",
         Name = "Authorization",
-        In = Microsoft.OpenApi.Models.ParameterLocation.Header,
-        Type = Microsoft.OpenApi.Models.SecuritySchemeType.ApiKey,
+        In = ParameterLocation.Header,
+        Type = SecuritySchemeType.ApiKey,
         Scheme = "Bearer"
     });
 
-    c.AddSecurityRequirement(new Microsoft.OpenApi.Models.OpenApiSecurityRequirement
+    c.AddSecurityRequirement(new OpenApiSecurityRequirement
     {
         {
-            new Microsoft.OpenApi.Models.OpenApiSecurityScheme
+            new OpenApiSecurityScheme
             {
-                Reference = new Microsoft.OpenApi.Models.OpenApiReference
+                Reference = new OpenApiReference
                 {
-                    Type = Microsoft.OpenApi.Models.ReferenceType.SecurityScheme,
+                    Type = ReferenceType.SecurityScheme,
                     Id = "Bearer"
                 }
             },
@@ -46,11 +48,11 @@ builder.Services.AddSwaggerGen(c =>
     });
 });
 
-// Configurar DbContext
+// Configurar DbContext con SQL Server
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-// Configurar JWT
+// Configurar autenticación JWT
 builder.Services.AddAuthentication(options =>
 {
     options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
@@ -66,8 +68,8 @@ builder.Services.AddAuthentication(options =>
         ValidateIssuerSigningKey = true,
         ValidIssuer = builder.Configuration["Jwt:Issuer"],
         ValidAudience = builder.Configuration["Jwt:Audience"],
-        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"]!)),
-        ClockSkew = TimeSpan.Zero
+        IssuerSigningKey = new SymmetricSecurityKey(
+            Encoding.UTF8.GetBytes(builder.Configuration["Jwt:Key"]!))
     };
 
     options.Events = new JwtBearerEvents
@@ -83,20 +85,29 @@ builder.Services.AddAuthentication(options =>
     };
 });
 
-// Registrar servicios
-builder.Services.AddScoped<AuthService>();
-builder.Services.AddScoped<IEmailService, EmailService>();
-builder.Services.AddScoped<IPasswordService, PasswordService>();
+// ============================================
+// REGISTRO DE SERVICIOS - ¡IMPORTANTE!
+// ============================================
 
-// Configurar CORS
+// Registrar servicios de aplicación
+builder.Services.AddScoped<AuthService>();           // Servicio de autenticación
+builder.Services.AddScoped<IEmailService, EmailService>();     // Servicio de email
+builder.Services.AddScoped<IPasswordService, PasswordService>(); // Servicio de contraseñas
+
+// Configurar CORS para permitir solicitudes desde el frontend
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowFrontend", policy =>
     {
-        policy.WithOrigins("http://localhost:3000", "https://localhost:3000")
-              .AllowAnyHeader()
-              .AllowAnyMethod()
-              .AllowCredentials();
+        policy.WithOrigins(
+                "http://localhost:3000",    // Next.js desarrollo
+                "https://localhost:3000",
+                "http://localhost:5173",    // Vite desarrollo (opcional)
+                "http://localhost:4200"     // Angular desarrollo (opcional)
+            )
+            .AllowAnyHeader()
+            .AllowAnyMethod()
+            .AllowCredentials();
     });
 });
 
@@ -106,21 +117,33 @@ var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
-    app.UseSwaggerUI();
+    app.UseSwaggerUI(c =>
+    {
+        c.SwaggerEndpoint("/swagger/v1/swagger.json", "Plataforma de Cursos API v1");
+    });
 }
 
 app.UseHttpsRedirection();
 app.UseCors("AllowFrontend");
-app.UseAuthentication();
+app.UseAuthentication();  // Importante: va antes de Authorization
 app.UseAuthorization();
 
 app.MapControllers();
 
-// Aplicar migraciones automáticamente
+// Crear base de datos automáticamente si no existe
 using (var scope = app.Services.CreateScope())
 {
     var dbContext = scope.ServiceProvider.GetRequiredService<ApplicationDbContext>();
-    dbContext.Database.Migrate();
+    try
+    {
+        dbContext.Database.EnsureCreated(); // Crea la BD si no existe
+        // dbContext.Database.Migrate(); // Usar Migrate si tienes migraciones
+    }
+    catch (Exception ex)
+    {
+        var logger = scope.ServiceProvider.GetRequiredService<ILogger<Program>>();
+        logger.LogError(ex, "Error al conectar con la base de datos");
+    }
 }
 
 app.Run();

@@ -1,15 +1,10 @@
 ﻿using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using PlataformaCursos_backend.DTOs;
 using PlataformaCursos_backend.Data;
-
-
+using PlataformaCursos_backend.DTOs;
 
 namespace PlataformaCursos_backend.Controllers
-
-
-
 {
     [Route("api/[controller]")]
     [ApiController]
@@ -38,8 +33,8 @@ namespace PlataformaCursos_backend.Controllers
                         u.Nombre,
                         u.Email,
                         u.FechaRegistro,
-                        u.IsActive,
-                        u.LastLogin,
+                        // u.IsActive,  // Eliminado - no existe en el modelo
+                        // u.LastLogin, // Eliminado - no existe en el modelo
                         Role = u.Role != null ? u.Role.Nombre : null
                     })
                     .ToListAsync();
@@ -67,8 +62,8 @@ namespace PlataformaCursos_backend.Controllers
                         u.Nombre,
                         u.Email,
                         u.FechaRegistro,
-                        u.IsActive,
-                        u.LastLogin,
+                        // u.IsActive,  // Eliminado - no existe en el modelo
+                        // u.LastLogin, // Eliminado - no existe en el modelo
                         Role = u.Role != null ? u.Role.Nombre : null,
                         u.IdRol
                     })
@@ -117,27 +112,6 @@ namespace PlataformaCursos_backend.Controllers
             }
         }
 
-        [HttpPut("{id}/toggle-status")]
-        public async Task<IActionResult> ToggleUserStatus(int id)
-        {
-            try
-            {
-                var user = await _context.Users.FindAsync(id);
-                if (user == null)
-                {
-                    return NotFound(new { message = "Usuario no encontrado" });
-                }
 
-                user.IsActive = !user.IsActive;
-                await _context.SaveChangesAsync();
-
-                return Ok(new { message = $"Usuario {(user.IsActive ? "activado" : "desactivado")} exitosamente" });
-            }
-            catch (Exception ex)
-            {
-                _logger.LogError(ex, $"Error al cambiar estado del usuario {id}");
-                return StatusCode(500, new { message = "Error interno del servidor" });
-            }
-        }
     }
 }

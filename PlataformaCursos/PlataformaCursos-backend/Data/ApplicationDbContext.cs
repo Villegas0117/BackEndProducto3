@@ -1,7 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using PlataformaCursos_backend.Models;
-using Microsoft.EntityFrameworkCore;
-using System.Data;
 
 namespace PlataformaCursos_backend.Data
 {
@@ -70,7 +68,8 @@ namespace PlataformaCursos_backend.Data
                 entity.Property(u => u.Nombre).HasMaxLength(100).IsRequired();
                 entity.Property(u => u.Email).HasMaxLength(100).IsRequired();
                 entity.Property(u => u.Password).IsRequired();
-                entity.Property(u => u.FechaRegistro).HasDefaultValueSql("GETUTCDATE()");
+                entity.Property(u => u.FechaRegistro)
+                    .HasDefaultValueSql("GETUTCDATE()"); 
             });
 
             modelBuilder.Entity<Role>(entity =>
@@ -82,12 +81,14 @@ namespace PlataformaCursos_backend.Data
             modelBuilder.Entity<Course>(entity =>
             {
                 entity.Property(c => c.Titulo).HasMaxLength(200).IsRequired();
-                entity.Property(c => c.FechaCreacion).HasDefaultValueSql("GETUTCDATE()");
+                entity.Property(c => c.FechaCreacion)
+                    .HasDefaultValueSql("GETUTCDATE()");
             });
 
             modelBuilder.Entity<Enrollment>(entity =>
             {
-                entity.Property(e => e.FechaInscripcion).HasDefaultValueSql("GETUTCDATE()");
+                entity.Property(e => e.FechaInscripcion)
+                    .HasDefaultValueSql("GETUTCDATE()");
             });
 
             modelBuilder.Entity<PasswordRecovery>(entity =>
@@ -103,10 +104,6 @@ namespace PlataformaCursos_backend.Data
                 new Role { IdRol = 2, Nombre = "instructor", Descripcion = "Puede crear y administrar cursos" },
                 new Role { IdRol = 3, Nombre = "estudiante", Descripcion = "Puede visualizar e inscribirse a cursos" }
             );
-
-            // (Opcional) Usuario administrador por defecto (la contraseña debe ser un hash)
-            // Para esto es mejor crear una migración después de tener el servicio de hash.
-            // Normalmente no se seedean usuarios en OnModelCreating, sino en migraciones separadas.
         }
     }
 }

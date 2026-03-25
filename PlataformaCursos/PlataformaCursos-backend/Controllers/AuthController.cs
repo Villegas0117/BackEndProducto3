@@ -1,13 +1,9 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using PlataformaCursos_backend.DTOs;
-using PlataformaCursos_backend.Services;
-using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using PlataformaCursos_backend.Data;
 using PlataformaCursos_backend.DTOs;
 using PlataformaCursos_backend.Models;
 using PlataformaCursos_backend.Services;
-
 
 namespace PlataformaCursos_backend.Controllers
 {
@@ -75,8 +71,8 @@ namespace PlataformaCursos_backend.Controllers
                     Email = registerDto.Email,
                     Password = hashedPassword,
                     IdRol = studentRole.IdRol,
-                    FechaRegistro = DateTime.UtcNow,
-                    IsActive = true
+                    FechaRegistro = DateTime.UtcNow
+                    // IsActive eliminado - no existe en el modelo
                 };
 
                 _context.Users.Add(user);
@@ -101,7 +97,8 @@ namespace PlataformaCursos_backend.Controllers
 
                 var user = await _context.Users
                     .Include(u => u.Role)
-                    .FirstOrDefaultAsync(u => u.Email == loginDto.Email && u.IsActive);
+                    .FirstOrDefaultAsync(u => u.Email == loginDto.Email);
+                // IsActive eliminado - no existe en el modelo
 
                 if (user == null)
                 {
@@ -116,9 +113,9 @@ namespace PlataformaCursos_backend.Controllers
                     return Unauthorized(new { message = "Credenciales inválidas" });
                 }
 
-                // Actualizar último login
-                user.LastLogin = DateTime.UtcNow;
-                await _context.SaveChangesAsync();
+                // LastLogin eliminado - no existe en el modelo
+                // user.LastLogin = DateTime.UtcNow;
+                // await _context.SaveChangesAsync();
 
                 // Generar el token JWT
                 var token = _authService.GenerateJwtToken(user, user.Role);
@@ -154,7 +151,8 @@ namespace PlataformaCursos_backend.Controllers
                 _logger.LogInformation($"Solicitud de recuperación para: {forgotPasswordDto.Email}");
 
                 var user = await _context.Users
-                    .FirstOrDefaultAsync(u => u.Email == forgotPasswordDto.Email && u.IsActive);
+                    .FirstOrDefaultAsync(u => u.Email == forgotPasswordDto.Email);
+                // IsActive eliminado - no existe en el modelo
 
                 if (user == null)
                 {

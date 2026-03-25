@@ -1,49 +1,54 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
-using System.Data;
 using System.Text.Json.Serialization;
 
 namespace PlataformaCursos_backend.Models
 {
+    /// <summary>
+    /// Tabla: USUARIOS
+    /// </summary>
     public class User
     {
         [Key]
         [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
+        [Column("id_usuario")]
         public int IdUsuario { get; set; }
 
-        [Required(ErrorMessage = "El nombre es obligatorio")]
-        [MaxLength(100, ErrorMessage = "El nombre no puede exceder los 100 caracteres")]
+        [Required]
+        [MaxLength(100)]
+        [Column("nombre")]
         public string Nombre { get; set; } = null!;
 
-        [Required(ErrorMessage = "El email es obligatorio")]
-        [EmailAddress(ErrorMessage = "El formato del email no es válido")]
+        [Required]
+        [EmailAddress]
         [MaxLength(100)]
+        [Column("email")]
         public string Email { get; set; } = null!;
 
         [Required]
-        [JsonIgnore] 
+        [Column("password")]
+        [JsonIgnore] // No incluir la contraseña en las respuestas JSON
         public string Password { get; set; } = null!;
 
-        public DateTime FechaRegistro { get; set; } = DateTime.UtcNow;
-
-        public bool IsActive { get; set; } = true;
-
-        public DateTime? LastLogin { get; set; }
-
-        [ForeignKey("Role")]
+        [Required]
+        [Column("id_rol")]
         public int IdRol { get; set; }
 
+        [Column("fecha_registro")]
+        public DateTime FechaRegistro { get; set; }
+
+        // Relaciones
+        [ForeignKey("IdRol")]
         [JsonIgnore]
         public Role? Role { get; set; }
 
-        // Relaciones
         [JsonIgnore]
-        public ICollection<Course>? CoursesCreated { get; set; }
+        public ICollection<Course>? CoursesCreated { get; set; } // Cursos que creó (si es instructor)
 
         [JsonIgnore]
-        public ICollection<Enrollment>? Enrollments { get; set; }
+        public ICollection<Enrollment>? Enrollments { get; set; } // Cursos en los que está inscrito
 
         [JsonIgnore]
-        public ICollection<PasswordRecovery>? PasswordRecoveries { get; set; }
+        public ICollection<PasswordRecovery>? PasswordRecoveries { get; set; } // Solicitudes de recuperación
     }
 }
