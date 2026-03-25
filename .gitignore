@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# Compilación
+bin/
+obj/
+
+# Logs
+*.log
+
+# Archivos temporales
+*.cache
+*.tmp

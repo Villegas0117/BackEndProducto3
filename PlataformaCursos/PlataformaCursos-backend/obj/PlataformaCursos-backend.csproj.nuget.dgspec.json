@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj": {}
+    "C:\\BackEnd\\BackEndProducto3\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj": {}
   },
   "projects": {
-    "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj": {
+    "C:\\BackEnd\\BackEndProducto3\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
+        "projectUniqueName": "C:\\BackEnd\\BackEndProducto3\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
         "projectName": "PlataformaCursos-backend",
-        "projectPath": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
-        "packagesPath": "C:\\Users\\perez\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\obj\\",
+        "projectPath": "C:\\BackEnd\\BackEndProducto3\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
+        "packagesPath": "C:\\Users\\Desarrollo Trabajo\\.nuget\\packages\\",
+        "outputPath": "C:\\BackEnd\\BackEndProducto3\\PlataformaCursos\\PlataformaCursos-backend\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\perez\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Desarrollo Trabajo\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -44,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.200"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -54,9 +54,17 @@
               "target": "Package",
               "version": "[8.0.25, )"
             },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
               "version": "[6.6.2, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.17.0, )"
             }
           },
           "imports": [
@@ -70,6 +78,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.24, 8.0.24]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.24, 8.0.24]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.24, 8.0.24]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.24, 8.0.24]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
@@ -78,7 +104,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

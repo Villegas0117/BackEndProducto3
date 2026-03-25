@@ -21,7 +21,7 @@ namespace PlataformaCursos_backend.Models
         public string Email { get; set; } = null!;
 
         [Required]
-        [JsonIgnore] // No incluir la contraseña en las respuestas JSON
+        [JsonIgnore] 
         public string Password { get; set; } = null!;
 
         public DateTime FechaRegistro { get; set; } = DateTime.UtcNow;
