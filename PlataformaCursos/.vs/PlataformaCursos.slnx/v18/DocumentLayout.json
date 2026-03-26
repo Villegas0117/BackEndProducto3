@@ -3,32 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\plataformacursos-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\plataformacursos-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\dtos\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\dtos\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\dtos\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\plataformacursos-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\plataformacursos-backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\dtos\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -51,32 +75,12 @@
       "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\services\\ipasswordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\services\\ipasswordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -97,10 +101,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|c:\\users\\perez\\onedrive\\documentos\\cursos-backend\\plataformacursos\\plataformacursos-backend\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1758DFB2-E5B4-DB9C-B60D-D1B341A12088}|PlataformaCursos-backend\\PlataformaCursos-backend.csproj|solutionrelative:plataformacursos-backend\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -115,175 +115,71 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Data\\ApplicationDbContext.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Data\\ApplicationDbContext.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T17:09:51.553Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "PlataformaCursos-backend",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj*",
-              "RelativeToolTip": "PlataformaCursos-backend\\PlataformaCursos-backend.csproj*",
-              "ViewState": "AgIAABoAAAAAAAAAAAAQwBwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-25T20:00:59.951Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\AuthController.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Controllers\\AuthController.cs*",
-              "ViewState": "AgIAAOwAAAAAAAAAAAA9wAUAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T18:53:48.13Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "UsersController.cs",
               "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "PlataformaCursos-backend\\Controllers\\UsersController.cs",
               "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\UsersController.cs*",
               "RelativeToolTip": "PlataformaCursos-backend\\Controllers\\UsersController.cs*",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAAAHIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAANkAAAAAAAAAAAAiwO0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-25T16:36:06.307Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
+              "Title": "EnrollmentController.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\EnrollmentController.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Controllers\\EnrollmentController.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\EnrollmentController.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Controllers\\EnrollmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:40:58.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Services\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\IEmailService.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T19:39:12.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwOQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T18:53:48.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "CourseDto.cs",
               "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\CourseDto.cs",
               "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\CourseDto.cs",
               "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\CourseDto.cs",
               "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\CourseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-25T19:54:26.317Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ResetPasswordDto.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ResetPasswordDto.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\ResetPasswordDto.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ResetPasswordDto.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\ResetPasswordDto.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:54:10.206Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ForgotPasswordDto.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ForgotPasswordDto.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\ForgotPasswordDto.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ForgotPasswordDto.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\ForgotPasswordDto.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:53:58.326Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\LoginDto.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\LoginDto.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\LoginDto.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\LoginDto.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:53:43.168Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Program.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Program.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Program.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Program.cs*",
-              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T16:41:58.602Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ResgisterDto.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ResgisterDto.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\ResgisterDto.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ResgisterDto.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\ResgisterDto.cs*",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAqwBYAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:53:22.682Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "UserInfoDto.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\UserInfoDto.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\UserInfoDto.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\UserInfoDto.cs",
-              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\UserInfoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:53:13.16Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "LoginResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\LoginResponseDto.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\LoginResponseDto.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\LoginResponseDto.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\LoginResponseDto.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:52:46.185Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\appsettings.json",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\appsettings.json",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\appsettings.json*",
-              "RelativeToolTip": "PlataformaCursos-backend\\appsettings.json*",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-25T19:47:07.667Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
               "Title": "CoursesController.cs",
               "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\CoursesController.cs",
               "RelativeDocumentMoniker": "PlataformaCursos-backend\\Controllers\\CoursesController.cs",
@@ -296,51 +192,76 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\AuthService.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\AuthService.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Services\\AuthService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIMAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:32:50.65Z",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\appsettings.json",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\appsettings.json",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\appsettings.json",
+              "RelativeToolTip": "PlataformaCursos-backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-25T19:47:07.667Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "IPasswordService.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\IPasswordService.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Services\\IPasswordService.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\IPasswordService.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Services\\IPasswordService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwAcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:43:48.795Z",
+              "WhenOpened": "2026-03-25T17:09:51.553Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "PasswordService.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\PasswordService.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Services\\PasswordService.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\PasswordService.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Services\\PasswordService.cs*",
-              "ViewState": "AgIAACcAAAAAAAAAAAAcwD0AAAABAAAAAAAAAA==",
+              "DocumentIndex": 13,
+              "Title": "ForgotPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ForgotPasswordDto.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\ForgotPasswordDto.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ForgotPasswordDto.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\ForgotPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:44:56.119Z",
+              "WhenOpened": "2026-03-25T19:53:58.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResetPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ResetPasswordDto.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\ResetPasswordDto.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ResetPasswordDto.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\ResetPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T19:54:10.206Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Program.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Program.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Program.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Program.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAjwIgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T16:41:58.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "EmailService.cs",
               "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\EmailService.cs",
               "RelativeDocumentMoniker": "PlataformaCursos-backend\\Services\\EmailService.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\EmailService.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Services\\EmailService.cs*",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\EmailService.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Services\\EmailService.cs",
               "ViewState": "AgIAAEYAAAAAAAAAAAAcwFwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-25T19:43:15.045Z",
@@ -348,94 +269,159 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "IEmailService.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\IEmailService.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Services\\IEmailService.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\IEmailService.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Services\\IEmailService.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABWAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\AuthService.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Services\\AuthService.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAUwIMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T19:39:12.187Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-25T19:32:50.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlataformaCursos-backend.csproj",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
+              "RelativeToolTip": "PlataformaCursos-backend\\PlataformaCursos-backend.csproj",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-25T20:00:59.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T19:53:43.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ResgisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ResgisterDto.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\ResgisterDto.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\ResgisterDto.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\ResgisterDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T19:53:22.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserInfoDto.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\UserInfoDto.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\UserInfoDto.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\UserInfoDto.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\UserInfoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T19:53:13.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\DTOs\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\DTOs\\LoginResponseDto.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\DTOs\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T19:52:46.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPasswordService.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\IPasswordService.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Services\\IPasswordService.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\IPasswordService.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Services\\IPasswordService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T19:43:48.795Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
-              "Title": "Course.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Course.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\Course.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Course.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Models\\Course.cs*",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB4AAABGAAAAAAAAAA==",
+              "Title": "PasswordService.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\PasswordService.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Services\\PasswordService.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Services\\PasswordService.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Services\\PasswordService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwD0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T18:42:48.454Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-25T19:44:56.119Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
-              "Title": "PasswordRecovery.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\PasswordRecovery.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\PasswordRecovery.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\PasswordRecovery.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Models\\PasswordRecovery.cs*",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCYAAAABAAAAAAAAAA==",
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Course.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Models\\Course.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB4AAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T18:42:51.579Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-25T18:42:48.454Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
-              "Title": "Enrollment.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Enrollment.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\Enrollment.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Enrollment.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Models\\Enrollment.cs*",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAQwCQAAAABAAAAAAAAAA==",
+              "Title": "PasswordRecovery.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\PasswordRecovery.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\PasswordRecovery.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\PasswordRecovery.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Models\\PasswordRecovery.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T17:27:25.199Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-25T18:42:51.579Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 22,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\User.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\User.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Models\\User.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Enrollment.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Models\\Enrollment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwCQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T17:38:16.409Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-25T17:27:25.199Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 23,
-              "Title": "Role.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Role.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\Role.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Role.cs*",
-              "RelativeToolTip": "PlataformaCursos-backend\\Models\\Role.cs*",
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\User.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Models\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T18:42:52.49Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-25T17:38:16.409Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 24,
-              "Title": "EnrollmentController.cs",
-              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\EnrollmentController.cs",
-              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Controllers\\EnrollmentController.cs",
-              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Controllers\\EnrollmentController.cs",
-              "RelativeToolTip": "PlataformaCursos-backend\\Controllers\\EnrollmentController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "PlataformaCursos-backend\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\perez\\OneDrive\\Documentos\\cursos-backend\\PlataformaCursos\\PlataformaCursos-backend\\Models\\Role.cs",
+              "RelativeToolTip": "PlataformaCursos-backend\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-25T16:40:58.868Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-25T18:42:52.49Z"
             }
           ]
         }

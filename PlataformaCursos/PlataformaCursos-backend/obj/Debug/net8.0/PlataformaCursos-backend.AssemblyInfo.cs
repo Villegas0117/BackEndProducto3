@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PlataformaCursos-backend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e90fc43217004f095df55016483570f462b10b1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22483d4becffe84ae1ea9d7ccba3e80c461790c4")]
 [assembly: System.Reflection.AssemblyProductAttribute("PlataformaCursos-backend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PlataformaCursos-backend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
